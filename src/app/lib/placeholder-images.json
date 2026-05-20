@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "A modern classroom setting with students engaged in collaborative learning",
+      "imageUrl": "https://picsum.photos/seed/ascend-hero/1200/800",
+      "imageHint": "modern education"
+    },
+    {
+      "id": "course-beginner",
+      "description": "Person using a laptop with code on screen",
+      "imageUrl": "https://picsum.photos/seed/beginner/600/400",
+      "imageHint": "beginner coding"
+    },
+    {
+      "id": "course-intermediate",
+      "description": "Multiple screens with data visualization charts",
+      "imageUrl": "https://picsum.photos/seed/intermediate/600/400",
+      "imageHint": "data analysis"
+    },
+    {
+      "id": "course-advanced",
+      "description": "Abstract server racks and network nodes",
+      "imageUrl": "https://picsum.photos/seed/advanced/600/400",
+      "imageHint": "cloud architecture"
+    }
+  ]
+}
